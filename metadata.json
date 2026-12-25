@@ -1,0 +1,6 @@
+{
+  "name": "Spotify Keychain Connect V4.0",
+  "description": "Companion studio for the ESP32-C3 ST7789 music keychain featuring live BLE GATT connectivity, a pixel-accurate 240x320 TFT Design Studio, complete ESP32 firmware generation with static validation, and exportable Android Kotlin source code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
